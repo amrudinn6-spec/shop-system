@@ -1,0 +1,51 @@
+body {
+    background-color: #f8f9fa;
+    font-family: Arial, sans-serif;
+}
+
+.hero {
+    background: linear-gradient(135deg, #212529, #495057);
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+.section-title {
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.product-card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-card img {
+    height: 220px;
+    object-fit: cover;
+}
+
+.card h2 {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.hero-slider {
+    border-radius: 1.25rem;
+    overflow: hidden;
+    position: relative;
+}
+
+.hero-slider img {
+    transition: opacity 0.8s ease-in-out;
+    display: block;
+}
